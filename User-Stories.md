@@ -5,6 +5,8 @@
   * I would like to be able to search posts, by title or tag. (Bonus: search by comments.)
   * I would like to have a 'Login/Create Account' button on the navigation bar.
   * If I want to interact with the website in a way that requires login, I will be redirected to a `/sign-in` page.
+  * I would like to see a sidebar that persists on each page, and that displays a list of tags.
+    * I would like these tags to be clickable, so as to perform search functionality (as listed below).
 
 ## Logging in
 * When I'm not logged in, I should see that the Login page is available at top of the navigation.
@@ -44,11 +46,19 @@
 * If I verify that I want to delete my post, my post should be removed.
   * When my post is removed, all comments on my post should also be removed.
 
+## Tags
+* When I'm creating a new post, I should see a list of available tags I can attribute to my post.
+* I should be able to apply as many tags to my post as I would like.
+* I would like these tags to be displayed on my post when it is displayed anywhere on the site.
+* When viewing the post on the site, I would like these tags to be clickable, so that if I click on a tag, I am redirected to `/search-results/:search-term` with my clicked tag as the search term.
+* I would like to see a sidebar that persists on each page, and that displays a list of tags.
+  * I would like these tags to also be clickable, so as to perform the same search functionality listed above.
+
 ## Commenting
 * When I'm not logged in, I should not be able to create a comment.
   * If I try to do so, I should be redirected to `/sign-in`.
 * I will click on the comments button attached to the post I'm interested in commenting on, and I should be redirected to `/posts/:id` for that post.
-* On the comments page, I can view other users' comments, as well as open up a text field to submit my own comment.
+* When on `/posts/:id`, I can view other users' comments, as well as open up a text field to submit my own comment.
   * If I try to submit a comment with no text, I should receive an error and be asked to try again.
 * Once I have filled out the comment text field, and clicked the submit comment button, my comment should be displayed at the bottom of the comment page.
 
