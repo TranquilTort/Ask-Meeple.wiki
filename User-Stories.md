@@ -37,7 +37,7 @@
   * If I try to submit a comment with no text, I should receive an error and be asked to try again.
 * Once I have filled out the comment text field, and clicked the submit comment button, my comment should be displayed at the bottom of the comment page.
 
-##Searching
+## Searching
 * I want searching to be available at all times/from any page via the navigation bar.
 * I would like the search form to be a simple text field and submit button.
 * When I type my input into the field and click the search button, I would like to be redirected to a page displaying all my search results.
