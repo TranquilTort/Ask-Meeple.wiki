@@ -30,7 +30,7 @@
 * I can leave this page by clicking in the navigation.
 
 ## Edit post
-* When I'm not logged in, I should not be able to create a post.
+* When I'm not logged in, I should not be able to edit a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/home`, and I want to edit my post, I should be able to click a button to edit my post.
 * After clicking to edit my post, I should be redirected to the `/posts/:id/edit`, where I should see a post edit form with my previous content already uploaded.
@@ -38,7 +38,7 @@
   * When I edit a post, nothing should happen to the comments attributed to it.
 
 ## Delete post
-* When I'm not logged in, I should not be able to create a post.
+* When I'm not logged in, I should not be able to delete a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/home`, and I want to delete my post, I should be able to click a delete button and asked for verification.
 * If I verify that I want to delete my post, my post should be removed.
