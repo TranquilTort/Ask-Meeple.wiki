@@ -52,6 +52,19 @@
   * If I try to submit a comment with no text, I should receive an error and be asked to try again.
 * Once I have filled out the comment text field, and clicked the submit comment button, my comment should be displayed at the bottom of the comment page.
 
+## Edit comment
+* When I'm not logged in, I should not be able to edit a comment.
+  * If I try to do so, I should be redirected to the `/sign-in`.
+* When I'm on `/posts/:id`, and I want to edit my comment, I should be able to click a button to edit my comment.
+* After clicking to edit my comment, I should see a form with my previous comment content already uploaded. I should be able to edit my comment here.
+* After I successfully edit my comment, my comment should automatically be updated without having to reload `/posts/:id`.
+
+## Delete comment
+* When I'm not logged in, I should not be able to delete a comment.
+  * If I try to do so, I should be redirected to the `/sign-in`.
+* When I'm on `/posts/:id`, and I want to delete my comment, I should be able to click a delete button and asked for verification.
+* If I verify that I want to delete my comment, my comment should be removed.
+
 ## Searching
 * I want searching to be available at all times/from any page via the navigation bar.
 * I would like the search form to be a simple text field and submit button.
