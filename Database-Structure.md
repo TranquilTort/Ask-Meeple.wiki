@@ -4,4 +4,6 @@ Photo of Database structure
 
 ![](https://imgur.com/abPa2NP/)
 
+![Testing alt text](https://imgur.com/abPa2NP/)
+
 Credit: https://dbdiagram.io/d
