@@ -23,11 +23,11 @@ This page displays a form for registering a new user.
 * `GET /register`
 * `POST /register`
 
-## `/posts`
+## `/new-post`
 This page displays a form for a new post.
 
-* `GET /posts`
-* `POST /posts`
+* `GET /new-post`
+* `POST /new-post`
 
 ## `/posts/:id`
 This page displays a particular post's body, as well as its comments.  New comments for a given post are entered here.
