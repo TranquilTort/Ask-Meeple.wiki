@@ -18,7 +18,7 @@ The navigation bar is present on all pages.  The navigation bar has a sign-in bu
 * `GET /posts`
 * `POST /search/:search-term`
 
-## Search bar
+## Search results
 
 * `GET /search/:search-term`
 * `DELETE /posts/:id`
