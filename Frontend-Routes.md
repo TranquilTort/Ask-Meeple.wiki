@@ -24,7 +24,7 @@ This page displays a form for registering a new user.
 * `POST /register`
 
 ## `/new-post`
-This page displays a form for a new post.
+This page displays a blank form for a new post.
 
 * `GET /new-post`
 * `POST /new-post`
@@ -36,11 +36,10 @@ This page displays a particular post's body, as well as its comments.  New comme
 * `POST /posts/:id/comments`
 * `DELETE /posts/:id`
 * `DELETE /posts/:post-id/comments/:comment-id`
-* `PUT /posts/:id/`
 * `PUT /posts/:post-id/comments/:comment-id`
 
 ## `/posts/:id/edit`
-This page displays a form for editing an existing post.
+This page displays a form for editing an existing post.  The form will be pre-filled with existing data.
 
 * `GET /posts/:id/edit`
 * `POST /posts/:id/edit`
