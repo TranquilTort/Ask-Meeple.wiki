@@ -34,8 +34,10 @@ This page displays a particular post's body, as well as its comments.  New comme
 
 * `GET /posts/:id`
 * `POST /posts/:id/comments`
-* `DELETE /posts/:id/comments`
-* `PUT /posts/:id/comments`
+* `DELETE /posts/:id`
+* `DELETE /posts/:post-id/comments/:comment-id`
+* `PUT /posts/:id/`
+* `PUT /posts/:post-id/comments/:comment-id`
 
 ## `/posts/:id/edit`
 This page displays a form for editing an existing post.
