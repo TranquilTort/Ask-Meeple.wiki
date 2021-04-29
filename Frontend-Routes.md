@@ -4,19 +4,7 @@
 
 This page is the homepage, it displays posts, sorted by most recent.  
 
-For logged-in users, the user can see update/delete buttons for posts belonging to that user.
-
 * `GET /`
-* `PUT /posts/:id`
-* `DELETE /posts/:id`
-
-## Navigation bar
-The navigation bar is present on all pages.  The navigation bar has a sign-in button, and a register button, and the search bar.  For logged-in users, the navigation bar also has a 'Create Post' button.
-
-* `GET /sign-in`
-* `GET /register`
-* `GET /posts`
-* `POST /search/:search-term`
 
 ## Search results
 
