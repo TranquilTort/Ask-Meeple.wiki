@@ -78,7 +78,7 @@
 ## Searching
 * I want searching to be available at all times/from any page via the navigation bar.
 * I would like the search form to be a simple text field and submit button.
-* When I type my input into the field and click the search button, I would like to be redirected to `/search-results/:search-term` displaying all my search results.
+* When I type my input into the field and click the search button, I would like to be redirected to `/search/:search-term` displaying all my search results.
 * I would like search results to be displaying in a similar manner to `/` layout, with the same features (such as edit and delete post).
 * Search results should contain posts whose body text, title, or tags match my search query.
 * From the results page, I should be able to click on any post to view it and it's comments.
