@@ -1,5 +1,5 @@
 ## Viewing site (as unauthorized user)
-* When I'm on the `/home` page:
+* When I'm on the `/` page:
   * I would like to be able to view posts.
   * I would like to be able to view comments.
   * I would like to be able to search posts, by title or tag. (Bonus: search by comments.)
@@ -12,13 +12,13 @@
 * When I'm not logged in, I should see that the Login page is available at top of the navigation.
 * When I try to perform an action that requires authentication, I should be redirected to the `/sign-in`.
 * On the Login page, I should see a form that allows me to enter my email and password.
-* Upon successful authentication, I should automatically be logged in and redirected to the `/home`.
+* Upon successful authentication, I should automatically be logged in and redirected to the `/`.
 * If I don't have an account already, I should be given the option to create an account via a button that links to the  `/register`.
 
 ## Sign up
 * As an unregistered user, I want to be provided with a form to easily enter my desired username, email and password.
   * Any errors in my password authentication, or if my username is not unique, will be presented to me clearly in order for me to fix those errors.
-* Upon successful completion of the Signup form, I will automatically be logged in and redirected to the `/home`.
+* Upon successful completion of the Signup form, I will automatically be logged in and redirected to the `/`.
 * Now I should have access to actions that require authentication.
 
 ## Creating post
@@ -34,7 +34,7 @@
 ## Edit post
 * When I'm not logged in, I should not be able to edit a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
-* When I'm on `/home`, and I want to edit my post, I should be able to click a button to edit my post.
+* When I'm on `/`, and I want to edit my post, I should be able to click a button to edit my post.
 * After clicking to edit my post, I should be redirected to the `/posts/:id/edit`, where I should see a post edit form with my previous content already uploaded.
 * After I successfully edit my post, I should be redirected to `/posts/:id`.
   * When I edit a post, nothing should happen to the comments attributed to it.
@@ -42,7 +42,7 @@
 ## Delete post
 * When I'm not logged in, I should not be able to delete a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
-* When I'm on `/home`, and I want to delete my post, I should be able to click a delete button and asked for verification.
+* When I'm on `/`, and I want to delete my post, I should be able to click a delete button and asked for verification.
 * If I verify that I want to delete my post, my post should be removed.
   * When my post is removed, all comments on my post should also be removed.
 
@@ -79,7 +79,7 @@
 * I want searching to be available at all times/from any page via the navigation bar.
 * I would like the search form to be a simple text field and submit button.
 * When I type my input into the field and click the search button, I would like to be redirected to `/search-results/:search-term` displaying all my search results.
-* I would like search results to be displaying in a similar manner to `/home` layout, with the same features (such as edit and delete post).
+* I would like search results to be displaying in a similar manner to `/` layout, with the same features (such as edit and delete post).
 * Search results should contain posts whose body text, title, or tags match my search query.
 * From the results page, I should be able to click on any post to view it and it's comments.
 
