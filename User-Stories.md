@@ -50,7 +50,7 @@
 * When I'm creating a new post, I should see a list of available tags I can attribute to my post.
 * I should be able to apply as many tags to my post as I would like.
 * I would like these tags to be displayed on my post when it is displayed anywhere on the site.
-* When viewing the post on the site, I would like these tags to be clickable, so that if I click on a tag, I am redirected to `/search-results/:search-term` with my clicked tag as the search term.
+* When viewing the post on the site, I would like these tags to be clickable, so that if I click on a tag, I am redirected to `/search/:search-term` with my clicked tag as the search term.
 * I would like to see a sidebar that persists on each page, and that displays a list of tags.
   * I would like these tags to also be clickable, so as to perform the same search functionality listed above.
 
