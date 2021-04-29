@@ -15,7 +15,7 @@
 * Upon successful authentication, I should automatically be logged in and redirected to the `/`.
 * If I don't have an account already, I should be given the option to create an account via a button that links to the  `/register`.
 
-## Sign up
+## Signing up
 * As an unregistered user, I want to be provided with a form to easily enter my desired username, email and password.
   * Any errors in my password authentication, or if my username is not unique, will be presented to me clearly in order for me to fix those errors.
 * Upon successful completion of the Signup form, I will automatically be logged in and redirected to the `/`.
@@ -31,7 +31,7 @@
 * Once my post is completed correctly, I can click a submission button and be redirected to `/posts/:id` displaying my newly created post (I should also see comments here in the future).
 * I can leave this page by clicking in the navigation.
 
-## Edit post
+## Editing post
 * When I'm not logged in, I should not be able to edit a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/`, and I want to edit my post, I should be able to click a button to edit my post.
@@ -39,7 +39,7 @@
 * After I successfully edit my post, I should be redirected to `/posts/:id`.
   * When I edit a post, nothing should happen to the comments attributed to it.
 
-## Delete post
+## Deleting post
 * When I'm not logged in, I should not be able to delete a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/`, and I want to delete my post, I should be able to click a delete button and asked for verification.
@@ -62,14 +62,14 @@
   * If I try to submit a comment with no text, I should receive an error and be asked to try again.
 * Once I have filled out the comment text field, and clicked the submit comment button, my comment should be displayed at the bottom of the comment page.
 
-## Edit comment
+## Editing comments
 * When I'm not logged in, I should not be able to edit a comment.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/posts/:id`, and I want to edit my comment, I should be able to click a button to edit my comment.
 * After clicking to edit my comment, I should see a form with my previous comment content already uploaded. I should be able to edit my comment here.
 * After I successfully edit my comment, my comment should automatically be updated without having to reload `/posts/:id`.
 
-## Delete comment
+## Deleting comments
 * When I'm not logged in, I should not be able to delete a comment.
   * If I try to do so, I should be redirected to the `/sign-in`.
 * When I'm on `/posts/:id`, and I want to delete my comment, I should be able to click a delete button and asked for verification.
