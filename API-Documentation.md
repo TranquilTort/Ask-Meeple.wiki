@@ -12,5 +12,5 @@ This web app uses the following API routes to dynamically update the page.
 
 * Posts can be deleted by the post's owner, if that owner is logged in.  This can be done without causing a refresh/redirect.
 
-  * `DELETE /posts/:id`
+  * `DELETE /posts/:id/edit`
 
