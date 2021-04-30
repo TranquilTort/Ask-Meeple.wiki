@@ -39,7 +39,7 @@ This page displays a particular post's body, as well as its comments.  New comme
 * `PUT /posts/:post-id/comments/:comment-id`
 
 ## `/posts/:id/edit`
-This page displays a form for editing an existing post.  The form will be pre-filled with existing data.
+This page displays a form for editing an existing post.  The form will be pre-filled with existing data. `/posts/:id/edit` is also were users can delete their posts.
 
 * `GET /posts/:id/edit`
 * `POST /posts/:id/edit`
