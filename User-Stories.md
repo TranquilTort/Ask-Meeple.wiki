@@ -42,7 +42,8 @@
 ## Deleting post
 * When I'm not logged in, I should not be able to delete a post.
   * If I try to do so, I should be redirected to the `/sign-in`.
-* When I'm on `/`, and I want to delete my post, I should be able to click a delete button and asked for verification.
+* When I'm on `/`, and I want to delete my post, I should be able to click on a post I own and be taken to `/posts/:id/edit`. On `/posts/:id/edit` I should be given the option to delete my post.
+* If I click to delete my post, I should be asked to verify my action.
 * If I verify that I want to delete my post, my post should be removed.
   * When my post is removed, all comments on my post should also be removed.
 
