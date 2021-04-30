@@ -43,3 +43,4 @@ This page displays a form for editing an existing post.  The form will be pre-fi
 
 * `GET /posts/:id/edit`
 * `POST /posts/:id/edit`
+* `DELETE /posts/:id/edit`
