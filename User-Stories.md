@@ -13,7 +13,7 @@
 * When I try to perform an action that requires authentication, I should be redirected to the `/sign-in`.
 * On the Login page, I should see a form that allows me to enter my email and password.
 * Upon successful authentication, I should automatically be logged in and redirected to the `/`.
-* If I don't have an account already, I should be given the option to create an account via a button that links to the  `/register`.
+* If I don't have an account already, I should be given the option to create an account via a button that links to the  `/users/register`.
 
 ## Signing up
 * As an unregistered user, I want to be provided with a form to easily enter my desired username, email and password.
