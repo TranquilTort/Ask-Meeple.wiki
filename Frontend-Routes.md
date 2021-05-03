@@ -20,8 +20,8 @@ This page displays a form for signing into an account.
 ## `/register`
 This page displays a form for registering a new user.
 
-* `GET /register`
-* `POST /register`
+* `GET /user/register`
+* `POST /user/register`
 
 ## `/new-post`
 This page displays a blank form for a new post.
