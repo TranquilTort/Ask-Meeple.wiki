@@ -17,11 +17,11 @@ This page displays a form for signing into an account.
 * `GET /sign-in`
 * `POST /sign-in`
 
-## `/register`
+## `/users/register`
 This page displays a form for registering a new user.
 
-* `GET /user/register`
-* `POST /user/register`
+* `GET /users/register`
+* `POST /users/register`
 
 ## `/new-post`
 This page displays a blank form for a new post.
