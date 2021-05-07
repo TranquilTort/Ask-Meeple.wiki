@@ -1,7 +1,7 @@
 
 Link to Photo of Database structure
 
-[https://imgur.com/abPa2NP/](https://imgur.com/abPa2NP/)
+[https://imgur.com/tEJNiRK](https://imgur.com/tEJNiRK)
 
 
 Credit: https://dbdiagram.io/d
