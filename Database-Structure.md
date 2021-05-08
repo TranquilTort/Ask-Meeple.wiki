@@ -1,6 +1,8 @@
 
 Link to Photo of Database structure
 
-[https://imgur.com/tEJNiRK](https://imgur.com/tEJNiRK)
+![Database Structure](https://imgur.com/tEJNiRK)
 
-Credit: https://dbdiagram.io/d
+[Imgur](https://i.imgur.com/tEJNiRK.png)
+
+Credit: [https://dbdiagram.io/d](https://dbdiagram.io/d)
